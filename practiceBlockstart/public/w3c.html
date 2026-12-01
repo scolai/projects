@@ -40,7 +40,6 @@
     display: flex;
     justify-content: center;
     width: 100%;
-    padding-block: 3rem;
   }
 
   section {
@@ -164,8 +163,13 @@
 ***********************************/
 
   .boss-splash__container {
+    flex-direction: column;
     gap: 3rem;
     margin-bottom: 5rem;
+    
+    @media screen and (min-width: 960px) {
+      flex-direction: row;
+    }
   }
 
   .boss-splash__h1 {
@@ -198,12 +202,26 @@
     display: flex;
     flex-direction: column;
     gap: 2rem;
-    background-color: inherit;
-    width: 80%;
+    width: 100%;
+    padding-inline: 1rem;
+
+    @media screen and (min-width: 896px) {
+      background-color: inherit;
+      width: 80%;
+    }
   }
 
   .stakeholders-section__text {
-    width: 50%;  
+    width: 100%;  
+
+    @media screen and (min-width: 896px) {
+      width: 50%;  
+    }
+  }
+
+  .tiles-container {
+    display: flex;
+    flex-grow: 1;
   }
 
   .tiles {
@@ -232,21 +250,44 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    width: 80%;
-    gap: 6rem;
+    width: 100%;
+    padding-inline: 1rem;   
+
+    @media screen and (min-width: 1050px) {    
+      width: 80%;
+      gap: 6rem;
+    }
   }
 
   .horizontal-tile {
     display: flex;
-    justify-content: center;
-    gap: 8rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 6rem;
+
+    @media screen and (min-width: 1050px) {    
+      flex-direction: row;
+      justify-content: center;
+      gap: 8rem;
+    }
   }
 
   .horizontal-tile__text {
     display: flex;
     flex-direction: column;
-    width: 55%;
+    width: 100%;
+    padding-inline: 1rem;
+
+    @media screen and (min-width: 1050px) {    
+      width: 55%;
+    }
   }
+
+  .horizontal-tile__text p {
+    max-width: 65ch;
+
+  }
+
 
 
 
@@ -265,7 +306,6 @@
   .news-section__wrapper {
     display: flex;
     flex-direction: column;
-    align-items: ;
     gap: 1rem;
     width: 80%;
   }
@@ -281,13 +321,23 @@
   .tiles-container {
     display: flex;
     justify-content: center;
-    gap: 2rem;
+    gap: 1rem;
+    width: 100%;
+    flex-flow: row wrap;
   }
 
   .vertical-tile {
-    width: 25%;
     background-color: #fff;
     border-radius: 5px;
+    flex-grow: 1;
+    max-width: 65ch;
+    min-width: 250px;
+
+
+    @media screen and (min-width: 1060px) {
+      width: 15%;
+      flex-grow: 0;
+    }
   }
 
   .news-section__tile__h3 {
