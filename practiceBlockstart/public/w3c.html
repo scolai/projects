@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blockstart - W3C</title>
+  <link rel="stylesheet" href="/blockstart.css">
+<style>
+* {
+    font-family: sans-serif;
+
+    p { 
+      font-size: 1.1rem;
+      line-height: 1.3;
+    }
+
+    p a {
+      text-decoration: underline;
+    }
+
+    list-style-type: none;
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5 { font-family: sans-serif; }
+
+    a { text-decoration: none }
+    a:hover { text-decoration: underline }
+
+
+  .global-navbar__top-ribbon__container,
+  .global-navbar__main__container,
+  .boss-splash__container,
+  .stakeholders-section,
+  .tiles-container,
+  .portals-section,
+  .news-section {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding-block: 3rem;
+  }
+
+  section {
+    margin-block-end: 6rem;
+  }
+
+  .section-header {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .section-button {
+    padding-block: 1rem;
+    padding-inline: 1.5rem;
+    background-color: unset;
+    border: 1px solid #000;
+    border-radius: 999px;
+    font-size: 1rem;
+    font-weight: 600;
+    padding-block: 0.75rem;
+    padding-inline: 1.5rem;
+  }
+
+  .section-button a {
+    text-decoration: none;
+  }
+
+
+  .section-button:hover {
+    background-color: #bbb;
+    cursor: pointer;
+  }
+
+
+}
+
+
+/***********************************
+*
+* GLOBAL NAVIGATION
+*
+***********************************/
+  .global-navbar > * + * {
+    margin-block: 2rem;
+  } 
+
+/***********************************
+*
+* GLOBAL NAVIGATION - TOP RIBBON
+*
+***********************************/
+
+
+  .global-navbar__top-ribbon__container {
+    background-color: #eee;
+}
+
+  .global-navbar__top-ribbon {
+    display: flex;
+    justify-content: end;
+    margin: 0;
+    padding-block: 0.5rem;
+    padding-inline: 0;
+    width: 80%;
+    background-color: inherit;
+    gap: 2.8rem;
+  }
+
+  .global-navbar__top-ribbon__item {
+    padding-block: 0;
+    margin-block: 0;
+  }
+
+
+  .global-navbar__top-ribbon__item a {
+    text-decoration: underline;  
+    font-family: sans-serif;
+    font-size: 1rem;
+    font-weight: 200;
+    text-underline-offset: 0.25rem;
+  }
+
+/***********************************
+*
+* GLOBAL NAVIGATION - MAIN
+*
+***********************************/
+
+  .global_navbar__main {
+    width: 80%;
+    display: flex;
+    align-items: center;
+    flex-flow: row wrap;
+    justify-content: space-between;
+  }
+
+  .global-navbar__main__menu {
+    display: flex;
+    justify-content: center;
+    gap: 2.8rem;
+  }
+
+  .global-navbar__main__menu a {
+    font-family: sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    padding-block: 1rem;
+  }
+
+  .global-navbar__main__menu a {
+    text-underline-offset: 1rem;
+  }
+
+
+
+/***********************************
+*
+* BOSS SPLASH
+*
+***********************************/
+
+  .boss-splash__container {
+    gap: 3rem;
+    margin-bottom: 5rem;
+  }
+
+  .boss-splash__h1 {
+    font-size: 2rem;
+  }
+
+  .boss-splash__text {
+    width: 35%;
+  }
+
+  .boss-splash__text p {
+    
+    font-size: 1.2rem;
+    line-height: 1.2;
+  }
+
+/***********************************
+*
+* STAKEHOLDERS SECTION
+*
+***********************************/
+
+  .stakeholders-section {
+    background-color: #eee;
+    padding-block: 5rem;
+    margin-bottom: 5rem;
+  }
+
+  .stakeholders-section__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    background-color: inherit;
+    width: 80%;
+  }
+
+  .stakeholders-section__text {
+    width: 50%;  
+  }
+
+  .tiles {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 1rem;
+    padding-inline-start: unset;
+  }
+
+  .tile {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    background-color: #fff;
+  }
+
+
+
+/***********************************
+*
+* PORTALS SECTION
+*
+***********************************/
+
+  .portals-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+    gap: 6rem;
+  }
+
+  .horizontal-tile {
+    display: flex;
+    justify-content: center;
+    gap: 8rem;
+  }
+
+  .horizontal-tile__text {
+    display: flex;
+    flex-direction: column;
+    width: 55%;
+  }
+
+
+
+
+/***********************************
+*
+* LATEST NEWS SECTION
+*
+***********************************/
+
+  .news-section {
+    width: 100%;
+    background-color: #888;
+  }
+
+  .news-section__wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: ;
+    gap: 1rem;
+    width: 80%;
+  }
+
+  .news-section__h2 {
+    color: #fff;
+  }
+
+  .news-section * {
+    color: #fff;
+  }
+
+  .tiles-container {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .vertical-tile {
+    width: 25%;
+    background-color: #fff;
+    border-radius: 5px;
+  }
+
+  .news-section__tile__h3 {
+    color: #000;  
+  }
+
+  .news-section__tile__text {
+    padding-inline: 1.5rem;
+  }
+
+  .news-section__tile__text p {
+    color: #000;
+    line-height: 1.5;
+  }
+
+</style>
+</head>
+<body>
+  <blockstart>
+
+  <!-- global navbar -->
+    <div class="global-navbar">
+      <!-- top ribbon -->
+      <div class="global-navbar__top-ribbon__container">
+        <ul class="global-navbar__top-ribbon">
+          <li class="global-navbar__top-ribbon__item">
+            <a href="#">exercitation</a>
+          </li>
+          <li class="global-navbar__top-ribbon__item">
+            <a href="#">exercitation</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- navbar -->
+      <div class="global-navbar__main__container">
+        <div class="global_navbar__main">
+          <!-- logo -->
+          <shape class="" style="--w: 125px; --h: 125px; border-radius: 50%">logo</shape>
+          <!-- header links -->
+          <ul class="global-navbar__main__menu">
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  <!-- boss splash -->
+    <div class="boss-splash__container">
+      <!-- text -->
+      <div class="boss-splash__text">
+        <h1 class="boss-splash__h1">Making the web work</h1>
+        <p>The World Wide Web Consortium (W3C) develops standards and guidelines to help everyone build and enjoy a web based on the principles of accessibility, internationalization, privacy, security, and web sustainability.</p>
+        <button class="section-button">
+          <a href="w3c-about">Read more about W3C</a>
+        </button>
+      </div>
+      <!-- image -->
+      <shape style="--h: 40vh; --w: 40%">image</shape>
+    </div>
+
+<!-- stakeholders -->
+    <section class="stakeholders-section">
+      <div class="stakeholders-section__wrapper">
+        <!-- text -->
+        <div class="stakeholders-section__text">
+          <h2>Working with stakeholders of the web</h2>
+          <p>A range of organizations join the World Wide Web Consortium as Members to work with us to drive the direction of core web technologies and exchange ideas with industry and research leaders. We rotate randomly a few of our Member organizations' logos underneath.</p>
+          <p>A range of organizations join the World Wide Web Consortium as Members to work with us to drive the direction of core web technologies and exchange ideas with industry and research leaders. We rotate randomly a few of our Member organizations' logos underneath.</p>
+        </div>
+
+        <!-- row of tiles -->
+        <div class="tiles-container">
+          <ul class="tiles">
+            <!-- tile -->
+            <li class="tile">
+              <a href="#">
+                <shape style="--w: 175px; --h: 150px; --value: 9"></shape>
+              </a>
+            </li>
+            <li class="tile">
+              <a href="#">
+                <shape style="--w: 175px; --h: 150px; --value: 9"></shape>
+              </a>
+            </li>
+            <li class="tile">
+              <a href="#">
+                <shape style="--w: 175px; --h: 150px; --value: 9"></shape>
+              </a>
+            </li>
+            <li class="tile">
+              <a href="#">
+                <shape style="--w: 175px; --h: 150px; --value: 9"></shape>
+              </a>
+            </li>
+            <li class="tile">
+              <a href="#">
+                <shape style="--w: 175px; --h: 150px; --value: 9"></shape>
+              </a>
+            </li>
+            <li class="tile">
+              <a href="#">
+                <shape style="--w: 175px; --h: 150px; --value: 9"></shape>
+              </a>
+            </li>
+          </ul>
+      </div>
+        <!-- link -->
+        <div class="button-container">
+          <button class="section-button">
+            <a href="#">Discover how W3C supports these programs</a>
+          </button>
+        </div>
+    </section>
+
+<!-- portals -->
+    <section class="portals-section">
+      <div class="portals-wrapper">
+
+        <!-- horizontal tile -->
+        <section class="horizontal-tile"> 
+          <!-- image -->
+          <shape style="--w: 45%; --h: 400px">image</shape>
+          <!-- text -->
+          <div class="horizontal-tile__text">
+            <!-- title -->
+            <h2>title goes here</h2>
+            <!-- text -->
+            <p>vetica vegan, chartreuse intelligentsia affogato craft beer poutine viral health got meggings poke keffiyeh chambray forage swag bicycle rights.</p>
+            <p>vetica vegan, chartreuse intelligentsia affogato craft beer poutine viral health got meggings poke keffiyeh chambray forage swag bicycle rights.</p>
+            <hr>
+            <!-- link -->
+            <div class="button-container">
+              <button class="section-button">chartreuse intelligentsia affogato</button>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- horizontal tile -->
+        <section class="horizontal-tile"> 
+          <!-- image -->
+          <shape style="--w: 45%; --h: 400px">image</shape>
+          <!-- text -->
+          <div class="horizontal-tile__text">
+            <!-- title -->
+            <h2>title goes here</h2>
+            <!-- text -->
+            <p>vetica vegan, chartreuse intelligentsia affogato craft beer poutine viral health got meggings poke keffiyeh chambray forage swag bicycle rights.</p>
+            <p>vetica vegan, chartreuse intelligentsia affogato craft beer poutine viral health got meggings poke keffiyeh chambray forage swag bicycle rights.</p>
+            <hr>
+            <!-- link -->
+            <div class="button-container">
+              <button class="section-button">chartreuse intelligentsia affogato</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- horizontal tile -->
+        <section class="horizontal-tile"> 
+          <!-- image -->
+          <shape style="--w: 45%; --h: 400px">image</shape>
+          <!-- text -->
+          <div class="horizontal-tile__text">
+            <!-- title -->
+            <h2>title goes here</h2>
+            <!-- text -->
+            <p>vetica vegan, chartreuse intelligentsia affogato craft beer poutine viral health got meggings poke keffiyeh chambray forage swag bicycle rights.</p>
+            <p>vetica vegan, chartreuse intelligentsia affogato craft beer poutine viral health got meggings poke keffiyeh chambray forage swag bicycle rights.</p>
+            <hr>
+            <!-- link -->
+            <div class="button-container">
+              <button class="section-button">chartreuse intelligentsia affogato</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+<!-- latest news -->
+    <section class="news-section">
+      <div class="news-section__wrapper">
+        <header class="section-header">
+          <!-- title -->
+          <h2 class="news-section__h2">news goes here</h2>
+          <!-- text -->
+          <p>chartreuse intelligentsia <span><a href="">affogato</a></span><span>intelligentsia<a href="">affogato</a></span></p>
+        </header>
+
+      <!-- row of tiles -->
+      <div class="tiles-container">
+
+        <!-- tile -->
+          <section class="vertical-tile">
+            <!-- text -->
+            <div class="news-section__tile__text">
+              <!-- title -->
+              <h3 class="news-section__tile__h3">TAG Note explained: Self-Review Questionnaire: Societal Impact</h3>
+              <!-- text -->
+              <p>This blog post dives deeper into how as technologists we can interrogate the societal impact of the technologies we build, and how as we continue to evolve the web that platform continues to provide a net positive social benefit.</p>
+            </div>
+          </section>
+
+        <!-- tile -->
+          <section class="vertical-tile">
+            <!-- text -->
+            <div class="news-section__tile__text">
+              <!-- title -->
+              <h3 class="news-section__tile__h3">title goes here</h3>
+              <!-- text -->
+              <p>vetica vegan, chartreuse intelligentsia affogato craft beer poutine viral health got meggings poke keffiyeh chambray forage swag bicycle rights.</p>
+            </div>
+          </section>
+
+        <!-- tile -->
+          <section class="vertical-tile">
+            <!-- text -->
+            <div class="news-section__tile__text">
+              <!-- title -->
+              <h3 class="news-section__tile__h3">title goes here</h3>
+              <!-- text -->
+              <p>This blog post dives deeper into how as technologists we can interrogate the societal impact of the technologies we build, and how as we continue to evolve the web that platform continues to provide a net positive social benefit.</p>
+            </div>
+          </section>
+
+        <!-- tile -->
+          <section class="vertical-tile">
+            <!-- text -->
+            <div class="news-section__tile__text">
+              <!-- title -->
+              <h3 class="news-section__tile__h3">title goes here</h3>
+              <!-- text -->
+              <p>vetica vegan, chartreuse intelligentsia affogato craft beer poutine viral health got meggings poke keffiyeh chambray forage swag bicycle rights.</p>
+            </div>
+          </section>
+          </block>
+        </div>
+      </div>
+    </section>
+
+<!-- footer -->
+    <block class="horizontal center" style="--w: 100vw; --value: 8">
+      <!-- row of links, icons -->
+      <block class="horizontal" style="--w: 80%; --spacing: space-between">
+        <left class="horizontal" style="--gap: 1rem">
+          <a href="#">Home</a>
+          <a href="Contact">Contact</a>
+          <a href="Help">Help</a>
+          <a href="#">Support us</a>
+          <a href="#">Legal & Policies</a>
+          <a href="Corporation">Corporation</a>
+          <a href="System Status">System Status</a>
+        </left>
+        <right>
+          W3C on Mastodon
+        </right>
+      </block>
+      <!-- copyright, etc -->
+    </block>
+
+  </blockstart>
+</body>
+</html>
