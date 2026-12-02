@@ -160,6 +160,10 @@ blockstart .right {
   justify-content: flex-end; 
 }
 
+blockstart .left {
+  justify-content: start;
+}
+
 blockstart grid {
   --cols: auto;
   --rows: auto;
