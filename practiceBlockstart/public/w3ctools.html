@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blockstart Template</title>
+  <link rel="stylesheet" href="/blockstart.css">
+<style>
+
+* {
+    font-family: sans-serif;
+
+    p { 
+      font-size: 1.1rem;
+      line-height: 1.3;
+    }
+
+    p a {
+      text-decoration: underline;
+    }
+
+    list-style-type: none;
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5 { font-family: sans-serif; }
+
+    a { text-decoration: none }
+    a:hover { text-decoration: underline }
+
+
+  .global-navbar__top-ribbon__container,
+  .global-navbar__main__container,
+  .boss-splash__container,
+  .tiles-container,
+  section {
+    display: flex;
+    justify-content: center;
+    flex-flow: row wrap;
+    width: 100%;
+
+    @media screen and (min-width: 960px) {
+
+    }
+  }
+}
+
+  .section-button {
+    padding-block: 1rem;
+    padding-inline: 1.5rem;
+    background-color: unset;
+    border: 1px solid #000;
+    border-radius: 999px;
+    font-size: 1rem;
+    font-weight: 600;
+    padding-block: 0.75rem;
+    padding-inline: 1.5rem;
+  }
+
+  .section-button a {
+    text-decoration: none;
+  }
+
+
+  .section-button:hover {
+    background-color: #bbb;
+    cursor: pointer;
+  }
+
+
+/***********************************
+*
+* GLOBAL NAVIGATION
+*
+***********************************/
+  .global-navbar > * + * {
+    margin-block: 2rem;
+  } 
+
+/***********************************
+*
+* GLOBAL NAVIGATION - TOP RIBBON
+*
+***********************************/
+
+
+  .global-navbar__top-ribbon__container {
+    background-color: #eee;
+}
+
+  .global-navbar__top-ribbon {
+    display: flex;
+    justify-content: end;
+    margin: 0;
+    padding-block: 0.5rem;
+    padding-inline: 0;
+    width: 80%;
+    background-color: inherit;
+    gap: 2.8rem;
+  }
+
+  .global-navbar__top-ribbon__item {
+    padding-block: 0;
+    margin-block: 0;
+  }
+
+
+  .global-navbar__top-ribbon__item a {
+    text-decoration: underline;  
+    font-family: sans-serif;
+    font-size: 1rem;
+    font-weight: 200;
+    text-underline-offset: 0.25rem;
+  }
+
+/***********************************
+*
+* GLOBAL NAVIGATION - MAIN
+*
+***********************************/
+
+  .global_navbar__main {
+    width: 80%;
+    display: flex;
+    align-items: center;
+    flex-flow: row wrap;
+    justify-content: space-between;
+  }
+
+  .global-navbar__main__menu {
+    display: flex;
+    justify-content: center;
+    gap: 2.8rem;
+  }
+
+  .global-navbar__main__menu a {
+    font-family: sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    padding-block: 1rem;
+  }
+
+  .global-navbar__main__menu a {
+    text-underline-offset: 1rem;
+  }
+
+
+
+/***********************************
+*
+* BOSS SPLASH
+*
+***********************************/
+
+  .boss-splash__container {
+
+
+    @media screen and (min-width: 960px) {
+      background-color: #eee; 
+}
+
+  .boss-splash {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding-inline: 2rem;
+
+    @media screen and (min-width: 960px) {
+      flex-direction: row;
+      width: 80%;
+      padding-block-start: 1rem;
+      padding-block-end: 3rem;
+  }   
+}
+
+  .boss-splash__text, .boss-splash__image {
+    width: 100%;
+
+     @media screen and (min-width: 890px) {
+      width: 40%;
+    }
+  }
+}
+
+
+
+
+/***********************************
+*
+********** VALIDATORS
+*
+***********************************/
+
+  .validators__container {
+    display: flex;
+    gap: 1rem;
+    flex-flow: row wrap;
+    align-items: start;
+    justify-content: center;
+    row-gap: 5rem;
+  }
+
+  .validators-tile {
+    width: 100%;
+    min-width: 250px;
+    max-width: 300px;
+    padding-inline: 1rem;
+    flex-grow: 1;
+  }
+
+
+/***********************************
+*
+********** W3C API
+*
+***********************************/
+
+  .horizontal-tile__container {
+    display: flex;
+    flex-direction: column;
+  }
+
+</style>
+</head>
+<body>
+
+  <blockstart>
+
+  <!-- global navbar -->
+    <div class="global-navbar">
+      <!-- top ribbon -->
+      <div class="global-navbar__top-ribbon__container">
+        <ul class="global-navbar__top-ribbon">
+          <li class="global-navbar__top-ribbon__item">
+            <a href="#">exercitation</a>
+          </li>
+          <li class="global-navbar__top-ribbon__item">
+            <a href="#">exercitation</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- navbar -->
+      <div class="global-navbar__main__container">
+        <div class="global_navbar__main">
+          <!-- logo -->
+          <shape class="" style="--w: 125px; --h: 125px; border-radius: 50%">logo</shape>
+          <!-- header links -->
+          <ul class="global-navbar__main__menu">
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  <!-- boss splash -->
+    <div class="boss-splash__container">
+      <div class="boss-splash">
+      <!-- text -->
+        <div class="boss-splash__text">
+          <!-- breadcrumbs -->
+          <p class="no-flex" style="--w: 100%"><a href="/">Home</a> > About us</p>
+
+          <hr>
+
+          <h1>Validators and tools</h1>
+
+          <hr>
+
+          <!-- read this page in -->
+          <p class="no-flex" style="--w: 100%">Read this page in: <a href="#">Consortium</a>  <a href="#">Consortium</a></p>
+
+          <hr>
+
+          <p style="--w: 75%">The World Wide Web Consortium (W3C) develops standards and guidelines to help everyone build and enjoy a web based on the.</p>
+        </div>
+        <div class="boss-splash__image">
+
+        </div>
+      </div>
+    </div>
+
+<hr>
+<hr>
+
+
+  <!-- validators grid -->
+    <section class="section-validators validators__container">
+
+      <!-- tile -->
+      <section class="validators-tile">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <button class="section-button">W3C validator</button>
+      </section>      
+
+      <!-- tile -->
+      <section class="validators-tile">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <button class="section-button">W3C validator</button>
+      </section>    
+
+      <!-- tile -->
+      <section class="validators-tile">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <button class="section-button">W3C validator</button>
+      </section>    
+
+      <!-- tile -->
+      <section class="validators-tile">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <button class="section-button">W3C validator</button>
+      </section>    
+
+      <!-- tile -->
+      <section class="validators-tile">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <button class="section-button">W3C validator</button>
+      </section>    
+
+      <!-- tile -->
+      <section class="validators-tile">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <button class="section-button">W3C validator</button>
+      </section>    
+
+      <!-- tile -->
+      <section class="validators-tile">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <button class="section-button">W3C validator</button>
+      </section>    
+
+      <!-- tile -->
+      <section class="validators-tile">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <button class="section-button">W3C validator</button>
+      </section>    
+    </section>
+
+<hr>
+<hr>
+
+    <!-- w3c api horizontal tile-->
+
+    <section class="horizontal__container">
+      <!-- image -->
+      <shape style="--h: 40vh; --w: 40%">image</shape>      
+
+      <!-- text -->
+      <div class="horizontal-tile__text">
+        <h1>W3C API</h1>
+        <p>We are now making available public data on Specifications, Groups, Organizations and Users. We are providing a JSON format initially with alternate formats in the works and we will be expanding what information we expose over time.</p>
+        <button class="section-button">
+          <a href="w3c-about">Read more about W3C</a>
+        </button>
+      </div>
+    </section>
+
+<hr>
+<hr>
+
+    <!-- get help -->
+    <block class="horizontal">
+      <!-- tile -->
+      <block style="--w: 350px">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Stack Overflow has a great and active community focused around W3C Standards and W3C developer tools.</p>
+        <p>To ask a question to the W3C Community, we invite you to use the w3c tag.</p>
+        <button style="border-radius: 100vw">W3C validator</button>
+      </block>      
+
+      <!-- tile -->
+      <block style="--w: 350px">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Developers are welcome to get involved by contributing code, either to existing tools or proposed future projects.</p>
+        <p>Testing, bug reports, suggestions, or help in creating good documentation are also important!</p>
+        <p>You will find more information to get started in each project on their own web page.</p>
+        <button style="border-radius: 100vw">W3C validator</button>
+      </block>      
+
+      <!-- tile -->
+      <block style="--w: 350px">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <button style="border-radius: 100vw">W3C validator</button>
+      </block>      
+
+    </block>
+
+
+<!-- footer -->
+    <block class="horizontal center" style="--w: 100vw; --value: 8">
+      <!-- row of links, icons -->
+      <block class="horizontal" style="--w: 80%; --spacing: space-between">
+        <left class="horizontal" style="--gap: 1rem">
+          <a href="#">Home</a>
+          <a href="Contact">Contact</a>
+          <a href="Help">Help</a>
+          <a href="#">Support us</a>
+          <a href="#">Legal & Policies</a>
+          <a href="Corporation">Corporation</a>
+          <a href="System Status">System Status</a>
+        </left>
+        <right>
+          W3C on Mastodon
+        </right>
+      </block>
+      <!-- copyright, etc -->
+    </block>
+
+  </blockstart>
+
+</body>
+</html>

@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blockstart Template</title>
+  <link rel="stylesheet" href="/blockstart.css">
+<style>
+
+* {
+    font-family: sans-serif;
+
+    p { 
+      font-size: 1.1rem;
+      line-height: 1.3;
+    }
+
+    p a {
+      text-decoration: underline;
+    }
+
+    list-style-type: none;
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5 { font-family: sans-serif; }
+
+    a { text-decoration: none }
+    a:hover { text-decoration: underline }
+
+
+  .global-navbar__top-ribbon__container,
+  .global-navbar__main__container,
+  .boss-splash__container,
+  .stakeholders-section,
+  .tiles-container,
+  .portals-section,
+  .news-section {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
+/***********************************
+*
+* GLOBAL NAVIGATION
+*
+***********************************/
+  .global-navbar > * + * {
+    margin-block: 2rem;
+  } 
+
+/***********************************
+*
+* GLOBAL NAVIGATION - TOP RIBBON
+*
+***********************************/
+
+
+  .global-navbar__top-ribbon__container {
+    background-color: #eee;
+}
+
+  .global-navbar__top-ribbon {
+    display: flex;
+    justify-content: end;
+    margin: 0;
+    padding-block: 0.5rem;
+    padding-inline: 0;
+    width: 80%;
+    background-color: inherit;
+    gap: 2.8rem;
+  }
+
+  .global-navbar__top-ribbon__item {
+    padding-block: 0;
+    margin-block: 0;
+  }
+
+
+  .global-navbar__top-ribbon__item a {
+    text-decoration: underline;  
+    font-family: sans-serif;
+    font-size: 1rem;
+    font-weight: 200;
+    text-underline-offset: 0.25rem;
+  }
+
+/***********************************
+*
+* GLOBAL NAVIGATION - MAIN
+*
+***********************************/
+
+  .global_navbar__main {
+    width: 80%;
+    display: flex;
+    align-items: center;
+    flex-flow: row wrap;
+    justify-content: space-between;
+  }
+
+  .global-navbar__main__menu {
+    display: flex;
+    justify-content: center;
+    gap: 2.8rem;
+  }
+
+  .global-navbar__main__menu a {
+    font-family: sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    padding-block: 1rem;
+  }
+
+  .global-navbar__main__menu a {
+    text-underline-offset: 1rem;
+  }
+
+
+
+
+
+
+
+}
+</style>
+</head>
+<body>
+
+  <blockstart>
+
+  <!-- global navbar -->
+    <div class="global-navbar">
+      <!-- top ribbon -->
+      <div class="global-navbar__top-ribbon__container">
+        <ul class="global-navbar__top-ribbon">
+          <li class="global-navbar__top-ribbon__item">
+            <a href="#">exercitation</a>
+          </li>
+          <li class="global-navbar__top-ribbon__item">
+            <a href="#">exercitation</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- navbar -->
+      <div class="global-navbar__main__container">
+        <div class="global_navbar__main">
+          <!-- logo -->
+          <shape class="" style="--w: 125px; --h: 125px; border-radius: 50%">logo</shape>
+          <!-- header links -->
+          <ul class="global-navbar__main__menu">
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+            <li><a href="#">exercitation</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  <!-- boss splash -->
+    <block class="horizontal center" style="--w: 100%; --value: 8; --spacing: space-around">
+    <!-- text -->
+      <block style="--w: 40%">
+        <!-- breadcrumbs -->
+        <p class="no-flex" style="--w: 100%"><a href="/">Home</a> > About us</p>
+
+        <hr>
+
+        <h1>About Us</h1>
+
+        <hr>
+
+        <!-- read this page in -->
+        <p class="no-flex" style="--w: 100%">Read this page in: <a href="#">Consortium</a>  <a href="#">Consortium</a></p>
+
+        <hr>
+
+        <p style="--w: 75%">The World Wide Web Consortium (W3C) develops standards and guidelines to help everyone build and enjoy a web based on the.</p>
+      </block>
+      <block style="--w: 40%">
+
+      </block>
+    </block>
+
+<hr>
+<hr>
+
+
+  <!-- validators grid -->
+    <grid class="center" style="--w: 80%; --cols: 4; --rows: 2; gap: 3rem; align-items: start">
+
+      <!-- tile -->
+      <block style="--w: 250px">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <button style="border-radius: 100vw">W3C validator</button>
+      </block>      
+
+
+      <!-- tile -->
+      <block style="--w: 250px">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <ul class="horizontal" style="gap: 1rem">
+          <li style="text-decoration: underline"><a href="#">github</a></li>
+          <li style="text-decoration: underline"><a href="#">issues</a></li>
+        </ul>
+        <button style="border-radius: 100vw">W3C validator</button>
+      </block>      
+
+      <!-- tile -->
+      <block style="--w: 250px">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <ul class="horizontal" style="gap: 1rem">
+          <li style="text-decoration: underline"><a href="#">github</a></li>
+          <li style="text-decoration: underline"><a href="#">issues</a></li>
+        </ul>
+        <button style="border-radius: 100vw">W3C validator</button>
+      </block>      
+
+      <!-- tile -->
+      <block style="--w: 250px">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <ul class="horizontal" style="gap: 1rem">
+          <li style="text-decoration: underline"><a href="#">github</a></li>
+          <li style="text-decoration: underline"><a href="#">issues</a></li>
+        </ul>
+        <button style="border-radius: 100vw">W3C validator</button>
+      </block>      
+
+      <!-- tile -->
+      <block style="--w: 250px">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <ul class="horizontal" style="gap: 1rem">
+          <li style="text-decoration: underline"><a href="#">github</a></li>
+          <li style="text-decoration: underline"><a href="#">issues</a></li>
+        </ul>
+        <button style="border-radius: 100vw">W3C validator</button>
+      </block>      
+
+      <!-- tile -->
+      <block style="--w: 250px">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <ul class="horizontal" style="gap: 1rem">
+          <li style="text-decoration: underline"><a href="#">github</a></li>
+          <li style="text-decoration: underline"><a href="#">issues</a></li>
+        </ul>
+        <button style="border-radius: 100vw">W3C validator</button>
+      </block>      
+
+      <!-- tile -->
+      <block style="--w: 250px">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <ul class="horizontal" style="gap: 1rem">
+          <li style="text-decoration: underline"><a href="#">github</a></li>
+          <li style="text-decoration: underline"><a href="#">issues</a></li>
+        </ul>
+        <button style="border-radius: 100vw">W3C validator</button>
+      </block>      
+
+      <!-- tile -->
+      <block style="--w: 250px">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <ul class="horizontal" style="gap: 1rem">
+          <li style="text-decoration: underline"><a href="#">github</a></li>
+          <li style="text-decoration: underline"><a href="#">issues</a></li>
+        </ul>
+        <button style="border-radius: 100vw">W3C validator</button>
+      </block>      
+    </grid>
+
+<hr>
+<hr>
+
+    <!-- w3c api -->
+    <block class="horizontal center" style="--w: 75%; gap: 3rem">
+      <shape style="--w: 500px; --h: 200px"></shape>
+
+      <block>
+        <h2>w3c api</h2>
+        <p>We are now making available public data on Specifications, Groups, Organizations and Users. We are providing a JSON format initially with alternate formats in the works and we will be expanding what information we expose over time.</p>
+        <button style="--w: 35%; border-radius: 100vw">W3C validator</button>
+      </block>
+    </block>
+
+<hr>
+<hr>
+
+    <!-- get help -->
+    <block class="horizontal">
+      <!-- tile -->
+      <block style="--w: 350px">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Stack Overflow has a great and active community focused around W3C Standards and W3C developer tools.
+To ask a question to the W3C Community, we invite you to use the w3c tag.</p>
+        <button style="border-radius: 100vw">W3C validator</button>
+      </block>      
+
+      <!-- tile -->
+      <block style="--w: 350px">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Developers are welcome to get involved by contributing code, either to existing tools or proposed future projects.</p>
+        <p>Testing, bug reports, suggestions, or help in creating good documentation are also important!</p>
+        <p>You will find more information to get started in each project on their own web page.</p>
+        <button style="border-radius: 100vw">W3C validator</button>
+      </block>      
+
+      <!-- tile -->
+      <block style="--w: 350px">
+        <shape class="no-flex" style="--w: 30px; --h: 30px"></shape>
+        <h2>Launch your business today</h2>
+        <p>Checks your web pages for broken links.</p>
+        <button style="border-radius: 100vw">W3C validator</button>
+      </block>      
+
+    </block>
+
+
+<!-- footer -->
+    <block class="horizontal center" style="--w: 100vw; --value: 8">
+      <!-- row of links, icons -->
+      <block class="horizontal" style="--w: 80%; --spacing: space-between">
+        <left class="horizontal" style="--gap: 1rem">
+          <a href="#">Home</a>
+          <a href="Contact">Contact</a>
+          <a href="Help">Help</a>
+          <a href="#">Support us</a>
+          <a href="#">Legal & Policies</a>
+          <a href="Corporation">Corporation</a>
+          <a href="System Status">System Status</a>
+        </left>
+        <right>
+          W3C on Mastodon
+        </right>
+      </block>
+      <!-- copyright, etc -->
+    </block>
+
+  </blockstart>
+
+</body>
+</html>
